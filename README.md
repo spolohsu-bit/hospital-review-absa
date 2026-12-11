@@ -6,6 +6,12 @@ This repository contains reproducibility materials for the manuscript:
 
 The materials include prompt templates and analysis scripts used for aspect-based sentiment analysis, LDA topic modeling, validation metrics, cross-model agreement checks, and prevalence-adjusted PMI sensitivity analysis.
 
+## Call for Papers: *Applied Sciences* Special Issue
+
+Sheng-Hsun Hsu is Guest Editor of the *Applied Sciences* (MDPI) Special Issue **[Text Analytics and Large Language Models for Healthcare Service Quality](https://www.mdpi.com/journal/applsci/special_issues/2HL9UQV0OG)**. The Special Issue welcomes studies that apply text analytics or large language models to patient reviews, complaints, survey comments, and other patient feedback to measure and improve healthcare service quality. Research articles, reviews, and short communications are invited.
+
+Submission deadline: **20 June 2027**. Details and submission: <https://www.mdpi.com/journal/applsci/special_issues/2HL9UQV0OG>
+
 ## Repository Contents
 
 ```text
